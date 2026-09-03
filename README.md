@@ -1,6 +1,10 @@
 # ASIR MAHMUD
 **Full Stack Software Engineer · Next.js / React · Python / Node.js · AI Integration**
 
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&color=0e7490&center=true&vCenter=true&width=700&lines=Full%20Stack%20Software%20Engineer;Next.js%20%2F%20React%20%2F%20Django;AI%20%26%20LLM%20Integration" alt="typing" />
+</p>
+
 Bangladesh · Open to Remote · asirmahmuhddd@gmail.com · +880 1816-295343
 [Portfolio](https://asirmahmud.vercel.app) | [GitHub](https://github.com/AsirMahmud) | [LinkedIn](https://linkedin.com/in/asir-mahmud-4a5981278)
 
@@ -9,6 +13,14 @@ Bangladesh · Open to Remote · asirmahmuhddd@gmail.com · +880 1816-295343
 ## Profile
 
 Full Stack Software Engineer with 3 years of experience shipping production systems that serve 6,000+ daily users and closing 500+ real-world issues, with a track record of delivering platforms independently end-to-end. Expert across Next.js, React, Django, and TypeScript in SaaS, e-commerce, and AI domains, with hands-on experience in LLM integration, RAG pipelines, and Hugging Face.
+
+---
+
+## Visual Skills
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AsirMahmud/AsirMahmud/main/assets/skills.svg" alt="skills" />
+</p>
 
 ---
 

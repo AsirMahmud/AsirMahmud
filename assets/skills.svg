@@ -1,0 +1,28 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='700' height='140' viewBox='0 0 700 140'>
+  <style>
+    .title{font-family:Inter,Arial,Helvetica,sans-serif;font-size:14px;fill:#0f172a;font-weight:700}
+    .label{font-family:Inter,Arial,Helvetica,sans-serif;font-size:11px;fill:#0f172a}
+  </style>
+  <rect width='700' height='140' rx='10' fill='transparent'/>
+  <text x='20' y='26' class='title'>Skills — animated proficiency</text>
+
+  <text x='20' y='50' class='label'>Python</text>
+  <rect x='110' y='38' width='0' height='14' rx='6' fill='#3776AB'>
+    <animate attributeName='width' from='0' to='320' dur='1.2s' fill='freeze' />
+  </rect>
+
+  <text x='20' y='78' class='label'>Django / DRF</text>
+  <rect x='110' y='66' width='0' height='14' rx='6' fill='#092E20'>
+    <animate attributeName='width' from='0' to='300' dur='1.2s' begin='0.15s' fill='freeze' />
+  </rect>
+
+  <text x='20' y='106' class='label'>TypeScript / Next.js</text>
+  <rect x='200' y='94' width='0' height='14' rx='6' fill='#3178C6'>
+    <animate attributeName='width' from='0' to='280' dur='1.2s' begin='0.3s' fill='freeze' />
+  </rect>
+
+  <text x='20' y='134' class='label'>AI / LLM</text>
+  <rect x='110' y='122' width='0' height='14' rx='6' fill='#8B5CF6'>
+    <animate attributeName='width' from='0' to='260' dur='1.2s' begin='0.45s' fill='freeze' />
+  </rect>
+</svg>
